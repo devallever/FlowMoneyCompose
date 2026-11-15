@@ -135,7 +135,7 @@ fun ExpenseDonutChart(
     }
 }
 
-//@Preview(showBackground = false)
+@Preview(showBackground = true)
 @Composable
 fun ExpenseDonutChartPreview() {
     val sampleSegments = listOf(

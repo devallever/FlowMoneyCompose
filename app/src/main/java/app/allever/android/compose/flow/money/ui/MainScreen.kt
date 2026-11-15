@@ -160,7 +160,7 @@ fun Navigation(viewModel: MainViewModel, navController: NavController) {
                     .weight(1f)
             ) {
                 rememberIndex = 0
-                toast("明细, index = ${rememberIndex}")
+//                toast("明细, index = ${rememberIndex}")
             }
 
             //统计
@@ -172,7 +172,7 @@ fun Navigation(viewModel: MainViewModel, navController: NavController) {
                     .weight(1f)
             ) {
                 rememberIndex = 1
-                toast("统计, index = ${rememberIndex}")
+//                toast("统计, index = ${rememberIndex}")
             }
 
             //记一笔
@@ -222,7 +222,7 @@ fun Navigation(viewModel: MainViewModel, navController: NavController) {
                     .weight(1f)
             ) {
                 rememberIndex = 2
-                toast("资产, index = ${rememberIndex}")
+//                toast("资产, index = ${rememberIndex}")
             }
             //设置
             NavigationItem(
@@ -233,7 +233,7 @@ fun Navigation(viewModel: MainViewModel, navController: NavController) {
                     .weight(1f)
             ) {
                 rememberIndex = 3
-                toast("设置, index = ${rememberIndex}")
+//                toast("设置, index = ${rememberIndex}")
             }
         }
     }
