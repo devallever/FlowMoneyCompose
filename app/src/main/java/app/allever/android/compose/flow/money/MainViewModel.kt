@@ -2,6 +2,7 @@ package app.allever.android.compose.flow.money
 
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.lifecycle.ViewModel
 import app.allever.android.compose.flow.money.data.DailyDetail
 import app.allever.android.compose.flow.money.data.DailyRecordItem
@@ -126,4 +127,9 @@ class MainViewModel : ViewModel() {
             ),
         )))
     }
+
+    var switchRemind = mutableStateOf(true)
+    var switchQuickMode = mutableStateOf(false)
+    var switchAutoBackup = mutableStateOf(false)
+    var switchLock = mutableStateOf(true)
 }
